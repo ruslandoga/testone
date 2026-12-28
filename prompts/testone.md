@@ -1,0 +1,1 @@
+Ask me what feels too complex about this change, then wait. Check the code. Challenge one old assumption with a realistic counterexample if you can find one. Could we reuse or change existing code instead of adding logic? Compare both approaches. What can we delete while preserving the behavior we need? Recommend the simpler option and explain why. Don’t edit or publish anything.
